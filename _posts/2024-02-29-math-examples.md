@@ -19,3 +19,5 @@ Display: \\[\frac{y}{z}\\]
 ```
 Display: \\[\frac{y}{z}\\]
 ```
+
+Also I edited this old post.
